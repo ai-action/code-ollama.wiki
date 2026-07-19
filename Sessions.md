@@ -18,7 +18,7 @@ Sessions belong to the exact directory where they were created. The session mana
 
 Enter the following command in the TUI:
 
-```text
+```
 /sessions
 ```
 
@@ -58,7 +58,7 @@ The usual directory trust check still applies before the TUI opens.
 
 Use `/clear` to start a new session and clear the terminal display:
 
-```text
+```
 /clear
 ```
 
@@ -70,7 +70,7 @@ Use `/clear` when starting unrelated work. Use `/compact` when you want to keep 
 
 Long conversations can consume much of a model's context window. Enter:
 
-```text
+```
 /compact
 ```
 
@@ -87,7 +87,7 @@ Compaction permanently rewrites the session's saved message history and cannot r
 
 Enter `/stats` to show model usage for the current session:
 
-```text
+```
 /stats
 ```
 
@@ -105,13 +105,13 @@ Statistics are cumulative for the session and remain after compaction. They desc
 
 Each session has a directory under:
 
-```text
+```
 ~/.code-ollama/sessions/<session-id>/
 ```
 
 Its files are:
 
-```text
+```sh
 metadata.json   # title, model, timestamps, and working directory
 messages.jsonl  # saved conversation messages
 stats.json      # cumulative model usage, created after model calls
