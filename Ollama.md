@@ -8,13 +8,13 @@ Install Ollama on macOS with [Homebrew](https://brew.sh/):
 brew install ollama
 ```
 
-You can also download Ollama for macOS or Windows from the [official download page](https://ollama.com/download).
-
 Install Ollama on Linux:
 
 ```sh
 curl -fsSL https://ollama.com/install.sh | sh
 ```
+
+> You can also download Ollama for macOS or Windows from the [official download page](https://ollama.com/download).
 
 Confirm the CLI is installed:
 
