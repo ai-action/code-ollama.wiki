@@ -1,6 +1,7 @@
 Use these commands to run one-off prompts, check your setup, and resume saved sessions.
 
-The examples use `code-ollama`. The `collama` alias supports the same commands and options.
+> [!NOTE]
+> The examples use `code-ollama`. The `collama` alias supports the same commands and options.
 
 ## Commands
 
@@ -35,7 +36,8 @@ Quote prompts that contain spaces or shell characters.
 
 The `run` command loads applicable project instructions, [[Memory]], and [[Skills]]. It also exposes built-in tools and permitted [[MCP]] tools to the model.
 
-> **Warning:** One-off prompts execute tools in Auto mode without approval prompts. A model can edit files or run shell commands in the current project. Review the directory and its instructions before using `run`.
+> [!WARNING]
+> One-off prompts execute tools in Auto mode without approval prompts. A model can edit files or run shell commands in the current project. Review the directory and its instructions before using `run`.
 
 Tool use continues until the model returns a final response or reaches the limit of 25 tool turns.
 
