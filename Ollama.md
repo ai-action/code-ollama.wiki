@@ -2,7 +2,13 @@ Code Ollama requires an [Ollama](https://ollama.com/) server and at least one in
 
 ## Install
 
-Download Ollama for macOS or Windows from the [official download page](https://ollama.com/download).
+Install Ollama on macOS with [Homebrew](https://brew.sh/):
+
+```sh
+brew install ollama
+```
+
+You can also download Ollama for macOS or Windows from the [official download page](https://ollama.com/download).
 
 Install Ollama on Linux:
 
