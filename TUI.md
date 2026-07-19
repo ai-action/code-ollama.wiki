@@ -23,11 +23,11 @@ Continue only when you trust the workspace. Trusted directories are saved in `~/
 
 Press `Shift+Tab` to cycle through the execution modes:
 
-| Mode     | Behavior                                                                                                   |
-| -------- | ---------------------------------------------------------------------------------------------------------- |
+| Mode | Behavior |
+| --- | --- |
 | **Safe** | Runs read-only tools automatically and asks before editing files or running commands. This is the default. |
-| **Auto** | Runs permitted tools without asking for approval.                                                          |
-| **Plan** | Uses read-only tools for research and prepares a plan before making changes.                               |
+| **Auto** | Runs permitted tools without asking for approval. |
+| **Plan** | Uses read-only tools for research and prepares a plan before making changes. |
 
 After Code Ollama creates a plan, choose whether to continue planning or execute it in Safe or Auto mode.
 
@@ -53,20 +53,20 @@ Type a prompt and press Enter to submit it.
 
 Type `/` to show slash-command suggestions:
 
-| Command     | Description                                  |
-| ----------- | -------------------------------------------- |
-| `/clear`    | Clear the current session                    |
-| `/compact`  | Summarize the conversation and prune context |
-| `/stats`    | Show session usage statistics                |
-| `/sessions` | Manage sessions                              |
-| `/models`   | Manage Ollama models                         |
-| `/host`     | Configure the Ollama host                    |
-| `/mcp`      | Show MCP server status                       |
-| `/memory`   | Manage local memory                          |
-| `/skills`   | Show and manage loaded skills                |
-| `/theme`    | Change the theme                             |
-| `/search`   | Configure web search                         |
-| `/exit`     | Exit Code Ollama                             |
+| Command | Description |
+| --- | --- |
+| `/clear` | Clear the current session |
+| `/compact` | Summarize the conversation and prune context |
+| `/stats` | Show session usage statistics |
+| `/sessions` | Manage sessions |
+| `/models` | Manage Ollama models |
+| `/host` | Configure the Ollama host |
+| `/mcp` | Show MCP server status |
+| `/memory` | Manage local memory |
+| `/skills` | Show and manage loaded skills |
+| `/theme` | Change the theme |
+| `/search` | Configure web search |
+| `/exit` | Exit Code Ollama |
 
 Use the arrow keys to highlight a suggestion and press Enter to select it.
 
@@ -110,17 +110,17 @@ Press the Up arrow on an empty input to restore the most recently queued prompt 
 
 Press `?` to show or hide the shortcuts panel:
 
-| Shortcut      | Action                                 |
-| ------------- | -------------------------------------- |
-| `Enter`       | Submit the prompt                      |
-| `Up` / `Down` | Browse prompt history                  |
-| `Ctrl+R`      | Search prompt history                  |
-| `Ctrl+V`      | Attach a clipboard image               |
-| `Shift+Tab`   | Change mode                            |
-| `Ctrl+C`      | Clear input, interrupt a turn, or exit |
-| `/`           | Show command suggestions               |
-| `@`           | Show file suggestions                  |
-| `!`           | Run a shell command directly           |
+| Shortcut | Action |
+| --- | --- |
+| `Enter` | Submit the prompt |
+| `Up` / `Down` | Browse prompt history |
+| `Ctrl+R`  | Search prompt history |
+| `Ctrl+V` | Attach a clipboard image |
+| `Shift+Tab` | Change mode |
+| `Ctrl+C` | Clear input, interrupt a turn, or exit |
+| `/` | Show command suggestions |
+| `@` | Show file suggestions |
+| `!` | Run a shell command directly |
 
 ## Troubleshooting
 
