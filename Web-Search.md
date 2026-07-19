@@ -1,4 +1,4 @@
-Code Ollama can search the web with the `web_search` tool. DuckDuckGo works without configuration, while an optional [SearXNG](https://github.com/searxng/searxng) instance can be used as the primary provider.
+Code Ollama can search the web with the `web_search` tool. [DuckDuckGo](https://duckduckgo.com/) works without configuration, while an optional [SearXNG](https://github.com/searxng/searxng) instance can be used as the primary provider.
 
 ## Providers
 
